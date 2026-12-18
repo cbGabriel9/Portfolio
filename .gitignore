@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Currículo ATS tem telefone: não vai para o repositório público
+curriculo/ats.html
+curriculo/curriculo-ats.pdf
+curriculo/curriculo-visual.pdf

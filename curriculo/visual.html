@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- Versão visual: vai para public/curriculo.pdf (botão do portfólio). É pública, por isso sem telefone e endereço. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Gabriel Ceron Bianchi - Currículo</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 9.2pt; line-height: 1.38; color: #1f2933; }
+  .page { display: flex; width: 210mm; height: 297mm; overflow: hidden; }
+  aside { width: 68mm; background: #1e293b; color: #e2e8f0; padding: 14mm 7mm 10mm 9mm; }
+  main { flex: 1; padding: 13mm 11mm 10mm 10mm; }
+  h1 { font-size: 23pt; line-height: 1.05; margin: 0; color: #0f172a; font-weight: 600; }
+  .role { color: #0d9488; font-size: 12pt; font-weight: 600; margin: 3px 0 8px; letter-spacing: .5px; }
+  .summary { color: #475569; margin: 0 0 4px; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1.2px; color: #0f172a; margin: 11px 0 5px; padding-bottom: 3px; border-bottom: 2px solid #0d9488; }
+  aside h2 { color: #fff; border-color: #2dd4bf; margin-top: 14px; }
+  aside h2:first-child { margin-top: 0; }
+  aside p { margin: 0 0 5px; }
+  aside .label { color: #94a3b8; font-size: 7.8pt; text-transform: uppercase; letter-spacing: .8px; display: block; }
+  aside a { color: #e2e8f0; text-decoration: none; word-break: break-all; }
+  .pills { display: flex; flex-wrap: wrap; gap: 3px; margin-bottom: 4px; }
+  .pills span { background: #334155; border-radius: 3px; padding: 1px 6px; font-size: 8pt; }
+  .edu { margin-bottom: 6px; }
+  .edu b { display: block; color: #fff; }
+  .edu small { color: #94a3b8; }
+  .job { margin-bottom: 6px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-head b { font-size: 10pt; color: #0f172a; }
+  .job-head span { color: #0d9488; font-size: 8.5pt; font-weight: 600; white-space: nowrap; }
+  .org { color: #64748b; font-size: 8.8pt; margin-bottom: 2px; }
+  ul { margin: 2px 0 0; padding-left: 14px; }
+  li { margin: 1.5px 0; }
+  .stack { color: #0d9488; font-size: 8.3pt; }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside>
+    <h2>Contato</h2>
+    <p><span class="label">Cidade</span>Videira, SC</p>
+    <p><span class="label">Email</span><a href="mailto:g.ceronbianchi@gmail.com">g.ceronbianchi@gmail.com</a></p>
+    <p><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/gabriel-ceron-bianchi-58435425b/">in/gabriel-ceron-bianchi</a></p>
+    <p><span class="label">GitHub</span><a href="https://github.com/cbGabriel9">github.com/cbGabriel9</a></p>
+
+    <h2>Stack</h2>
+    <div class="pills"><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>PHP</span><span>C#</span><span>SQL</span></div>
+    <div class="pills"><span>React</span><span>Next.js</span><span>Tailwind</span><span>PWA</span></div>
+    <div class="pills"><span>FastAPI</span><span>SQLAlchemy</span><span>Drizzle</span><span>APIs REST</span></div>
+    <div class="pills"><span>PostgreSQL</span><span>MySQL</span></div>
+    <div class="pills"><span>Docker</span><span>Git</span><span>GitHub Actions</span><span>Vercel</span><span>Vitest</span></div>
+
+    <h2>Formação</h2>
+    <div class="edu"><b>Ciência da Computação</b>UNOESC<br><small>2024 - Atual</small></div>
+    <div class="edu"><b>Programador de Sistemas da Informação</b>SENAI, aprendizagem industrial<br><small>2023</small></div>
+    <div class="edu"><b>Técnico em Mecânica</b>SENAI<br><small>2022 - 2023</small></div>
+
+    <h2>Idiomas</h2>
+    <p>Português nativo<br>Inglês técnico intermediário</p>
+
+    <h2>Atividades</h2>
+    <p>Presidente da Atlética de Ciência da Computação, UNOESC Videira (2025 - Atual)</p>
+    <p>Testador e desenvolvedor do XAMPZ.net</p>
+    <p>Curso de Oratória (2023)</p>
+  </aside>
+
+  <main>
+    <h1>Gabriel Ceron Bianchi</h1>
+    <div class="role">Desenvolvedor Full Stack</div>
+    <p class="summary">Faço aplicações que resolvem problemas reais: apps em produção no dia a dia de uma indústria de mármores e granitos, integrados ao ERP, plataformas B2B de pedidos e um marketplace em beta. Gosto de entender o processo do cliente antes de escrever código, e de entregar com testes e deploy automatizado.</p>
+
+    <h2>Experiência</h2>
+    <div class="job">
+      <div class="job-head"><b>Desenvolvedor de Sistemas</b><span>2023 - Atual</span></div>
+      <div class="org">Santa Tereza Mármores e Granitos</div>
+      <ul>
+        <li><b>Medida inLoco:</b> PWA para medir soleiras e peitoris na obra e gerar o CSV que o ERP importa direto, sem redigitação. Em piloto com medidores. <span class="stack">React · TypeScript · PostgreSQL</span></li>
+        <li><b>App de Orçamento:</b> planilha Excel com macros virou app web, com o cálculo conferido centavo por centavo contra a original e proposta em PDF. <span class="stack">Next.js · Vitest</span></li>
+        <li><b>IBR Recortados:</b> plataforma B2B de pedidos de recortados de pedra que gera o arquivo de importação para o ERP da fábrica, com LGPD e revisão de segurança. <span class="stack">Next.js · Drizzle · Docker</span></li>
+        <li>Infraestrutura de TI da empresa e pipelines de CI/CD com testes, migrações e deploy automático.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><b>Professor de Tecnologia</b><span>2024 - Atual</span></div>
+      <div class="org">SENAI Videira</div>
+      <ul>
+        <li>Aulas para turmas de 14 a 19 anos: Indústria 4.0, Tecnologia da Informação e Comunicação, Projetos de Inovação e Qualidade.</li>
+      </ul>
+    </div>
+
+    <h2>Projetos</h2>
+    <div class="job">
+      <div class="job-head"><b>CortaPedra: marketplace B2B</b><span>No ar · beta</span></div>
+      <div class="org">TCC de Ciência da Computação, em dupla</div>
+      <ul>
+        <li>Conecta centrais de corte a marmoristas: pedido montado peça a peça, orçamento na hora, Pix, quadro de produção e etiquetas.</li>
+        <li>Mais de 1.000 testes automatizados, CI no GitHub, LGPD e proteções de API. <span class="stack">React · TypeScript · FastAPI · PostgreSQL · Docker</span></li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><b>Doce Mania: cardápio online</b><span>No ar</span></div>
+      <ul>
+        <li>Pedido vai pronto para o WhatsApp; a dona atualiza doces e preços sozinha e o site se republica. <span class="stack">JavaScript · Vercel · API do GitHub</span></li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="job-head"><b>Mystogan ERP</b></div>
+      <ul>
+        <li>ERP com pedidos, parceiros, estoque, entregas, financeiro e RH. <span class="stack">React · FastAPI · PostgreSQL · Docker</span></li>
+      </ul>
+    </div>
+  </main>
+</div>
+</body>
+</html>
